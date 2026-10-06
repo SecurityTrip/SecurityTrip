@@ -1,7 +1,7 @@
 ## Hi, I`m Ilia 👋
 
 # 💫 About Me:
-Junior Java
+Junior Kotlin|Java
 
 
 # 💻 Tech Stack:
